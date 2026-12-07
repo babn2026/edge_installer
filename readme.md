@@ -2,7 +2,7 @@
 稳定版存档：<https://github.com/babn2026/edge_installer/releases>
 
 最后检测更新时间
-2026-12-07 10:17:07 (UTC+8)
+2026-12-07 20:44:09 (UTC+8)
 
 ## 注意
 * Microsoft 直链会过期，请及时保存。
