@@ -2,7 +2,7 @@
 稳定版存档：<https://github.com/babn2026/edge_installer/releases>
 
 最后检测更新时间
-2026-12-17 07:47:07 (UTC+8)
+2026-12-17 12:47:49 (UTC+8)
 
 ## 注意
 * Microsoft 直链会过期，请及时保存。
@@ -103,30 +103,30 @@
 **下载链接**：[https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/7ce0cbe2-1052-4809-9ce3-f6f71f34c451?P1=1798069625&P2=404&P3=2&P4=RBVr1HvZLShU3gd%2bU%2bv4nPrHaHWmUL5EdSo%2f26mXI34XHc6LKUt915WaRUs%2bSTo7q47AifIsbZ8V8KO%2fFTsr%2fw%3d%3d](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/7ce0cbe2-1052-4809-9ce3-f6f71f34c451?P1=1798069625&P2=404&P3=2&P4=RBVr1HvZLShU3gd%2bU%2bv4nPrHaHWmUL5EdSo%2f26mXI34XHc6LKUt915WaRUs%2bSTo7q47AifIsbZ8V8KO%2fFTsr%2fw%3d%3d)  
 
 ## dev ARM64
-**最新版本**：161.0.4451.0  
-**文件大小**：263.41 MB  
-**文件名**：MicrosoftEdge_ARM64_161.0.4451.0.exe  
-**校验值（Sha256）**：48778238547e75a9a12a8e325854396bc36f78b54ca24f2a6356d0cec7f693fd  
-**下载链接**：[https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/34ca2fd6-f3c9-46e4-b47e-e95163decdbd?P1=1797634531&P2=404&P3=2&P4=YIOzLIDtyV%2f%2bCAB4pFPc%2fBhivJHdxNN7MTlThyQpklLab1imaLuSZc4mGj5cKxeFoUZZvyCYxSCmKJI7z4JIdg%3d%3d](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/34ca2fd6-f3c9-46e4-b47e-e95163decdbd?P1=1797634531&P2=404&P3=2&P4=YIOzLIDtyV%2f%2bCAB4pFPc%2fBhivJHdxNN7MTlThyQpklLab1imaLuSZc4mGj5cKxeFoUZZvyCYxSCmKJI7z4JIdg%3d%3d)  
+**最新版本**：161.0.4465.0  
+**文件大小**：263.51 MB  
+**文件名**：MicrosoftEdge_ARM64_161.0.4465.0.exe  
+**校验值（Sha256）**：207976a9839a6b4f7d5439efe2228494cc15027c87cd103d05f9dd1f8d3ce6b1  
+**下载链接**：[https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/0c397f53-c59b-4d40-a2e8-d4f13fdde4c9?P1=1798087667&P2=404&P3=2&P4=BBQx0KP1sznc%2bU%2fjXaSKZbrGRNuvNn%2fINaaDMWOofv0vG1WPwTPq33tYf%2fHVNntGIPgOPT6EjndrgFYmQBp8GQ%3d%3d](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/0c397f53-c59b-4d40-a2e8-d4f13fdde4c9?P1=1798087667&P2=404&P3=2&P4=BBQx0KP1sznc%2bU%2fjXaSKZbrGRNuvNn%2fINaaDMWOofv0vG1WPwTPq33tYf%2fHVNntGIPgOPT6EjndrgFYmQBp8GQ%3d%3d)  
 
 ## canary x86
-**最新版本**：161.0.4468.0  
-**文件大小**：236.33 MB  
-**文件名**：MicrosoftEdge_X86_161.0.4468.0.exe  
-**校验值（Sha256）**：4eb31351bc4060becfa72a2cd6f9b4235dd99e1cf446118511876aa681c5b39f  
-**下载链接**：[https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/c7de0e5b-a6bc-48be-becc-327ee4f84678?P1=1798044268&P2=404&P3=2&P4=AwoDks6vIrsGivJ1dLzSA7JfNj%2fMJs76dGol9nr2uReF%2fLofX50V7NY%2byR%2b%2fC9RUbvhXHUXMpsOcNEfH8XXVCg%3d%3d](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/c7de0e5b-a6bc-48be-becc-327ee4f84678?P1=1798044268&P2=404&P3=2&P4=AwoDks6vIrsGivJ1dLzSA7JfNj%2fMJs76dGol9nr2uReF%2fLofX50V7NY%2byR%2b%2fC9RUbvhXHUXMpsOcNEfH8XXVCg%3d%3d)  
+**最新版本**：161.0.4469.0  
+**文件大小**：236.63 MB  
+**文件名**：MicrosoftEdge_X86_161.0.4469.0.exe  
+**校验值（Sha256）**：d37f504f15f8249a05118452be0595acd197463f26e5b02dedb8cf86c3494694  
+**下载链接**：[https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/78708ef5-4c37-47a0-b2c4-76eabdb6d529?P1=1798087668&P2=404&P3=2&P4=NWW1%2bt2yK4jGqQdBsREJqRIKv5RvMyZVCyESbksEs33L5bTaQDSsC6HunckcduOUSJPOY%2fzxeDKbf2GC41LlvA%3d%3d](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/78708ef5-4c37-47a0-b2c4-76eabdb6d529?P1=1798087668&P2=404&P3=2&P4=NWW1%2bt2yK4jGqQdBsREJqRIKv5RvMyZVCyESbksEs33L5bTaQDSsC6HunckcduOUSJPOY%2fzxeDKbf2GC41LlvA%3d%3d)  
 
 ## canary x64
-**最新版本**：161.0.4468.0  
-**文件大小**：278.32 MB  
-**文件名**：MicrosoftEdge_X64_161.0.4468.0.exe  
-**校验值（Sha256）**：360586ae47e72425fe063d855a9d90aef400d5f25ab751dafddea641ec417155  
-**下载链接**：[https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/755b25cc-9de4-4087-949a-988ba18a4e1a?P1=1798044269&P2=404&P3=2&P4=EvIqsaT5tlyrA4twt8ATTHlpPPxHiiJCveG9QZdZEJF4NrMutX5a1d%2fG9iIHRVeMQU%2fGA%2bOIdOiXS0Bh5XJWjg%3d%3d](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/755b25cc-9de4-4087-949a-988ba18a4e1a?P1=1798044269&P2=404&P3=2&P4=EvIqsaT5tlyrA4twt8ATTHlpPPxHiiJCveG9QZdZEJF4NrMutX5a1d%2fG9iIHRVeMQU%2fGA%2bOIdOiXS0Bh5XJWjg%3d%3d)  
+**最新版本**：161.0.4469.0  
+**文件大小**：278.74 MB  
+**文件名**：MicrosoftEdge_X64_161.0.4469.0.exe  
+**校验值（Sha256）**：762fe815a1f9a7c40783f86f9b9e6203940300f9d86b62436df516c0d59acd3b  
+**下载链接**：[https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/2145e68d-ae82-4ae0-9786-fab74c3eb9c7?P1=1798087669&P2=404&P3=2&P4=lU93VObHNrhRgPmsSNeeC8OZwDWlfeqqzVs%2fJRcG%2f5b%2fJB2usS5Y8CS%2fpcdeTOy%2bJCkpAhOElvRi323Ue%2fgMxw%3d%3d](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/2145e68d-ae82-4ae0-9786-fab74c3eb9c7?P1=1798087669&P2=404&P3=2&P4=lU93VObHNrhRgPmsSNeeC8OZwDWlfeqqzVs%2fJRcG%2f5b%2fJB2usS5Y8CS%2fpcdeTOy%2bJCkpAhOElvRi323Ue%2fgMxw%3d%3d)  
 
 ## canary ARM64
-**最新版本**：161.0.4468.0  
-**文件大小**：267.46 MB  
-**文件名**：MicrosoftEdge_ARM64_161.0.4468.0.exe  
-**校验值（Sha256）**：0ac5479dbaedd12c8e8a5fb337748b2160cd1f69411a2ff3a54ca232d94b270c  
-**下载链接**：[https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/27455859-bf7a-492d-85ce-c101bc51a868?P1=1798044269&P2=404&P3=2&P4=Lincw9PMj5OfavlGF4WZPlzaEjajWu17k0M%2bdhSpPfznjjmFXRzQBfWsEn5y5IJZxsKuHqQU9BmOMoyPQPByRQ%3d%3d](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/27455859-bf7a-492d-85ce-c101bc51a868?P1=1798044269&P2=404&P3=2&P4=Lincw9PMj5OfavlGF4WZPlzaEjajWu17k0M%2bdhSpPfznjjmFXRzQBfWsEn5y5IJZxsKuHqQU9BmOMoyPQPByRQ%3d%3d)  
+**最新版本**：161.0.4469.0  
+**文件大小**：266.79 MB  
+**文件名**：MicrosoftEdge_ARM64_161.0.4469.0.exe  
+**校验值（Sha256）**：f7c066ddbb5979b4556dd6834016210623e902ef14d7eaa901158c96b42940bf  
+**下载链接**：[https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/c691d922-1c6d-4691-83f6-dd8cfba53e93?P1=1798087670&P2=404&P3=2&P4=dg2nbkEzALh%2fu7PNZorweD4%2b1npgKBq2sPe3owXCpHnXEGcD%2bk7rHixqEp%2bz2ZpwOcprQDXe6Ji2WuAF2P5Wgg%3d%3d](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/c691d922-1c6d-4691-83f6-dd8cfba53e93?P1=1798087670&P2=404&P3=2&P4=dg2nbkEzALh%2fu7PNZorweD4%2b1npgKBq2sPe3owXCpHnXEGcD%2bk7rHixqEp%2bz2ZpwOcprQDXe6Ji2WuAF2P5Wgg%3d%3d)  
 
