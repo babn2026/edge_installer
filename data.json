@@ -104,19 +104,19 @@
         "version": "162.0.4479.0"
     },
     "msedge-canary-win-x64": {
-        "\u6587\u4ef6\u540d": "MicrosoftEdge_X64_162.0.4479.0.exe",
-        "\u4e0b\u8f7d\u94fe\u63a5": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/12afdd85-1c0a-46f7-a7ec-a2490733d731?P1=1798522921&P2=404&P3=2&P4=ljJ2o5NKM8soscFLM%2bPvU%2b7x4%2bvddhrZNPSXsFhljNxtkQz4wGWbu3OIo0j63XvpejNm2TLgDj9bNqomxvpT4g%3d%3d",
-        "\u5b57\u8282\u5927\u5c0f": 292960096,
-        "Sha1": "b9KxNDQMArOVgFIfaXVP6CSpZ30=",
-        "Sha256": "ef9ef6e42b7851cf245c3dd3024606e871a85db0f82d0aecc370d19c75a81361",
-        "version": "162.0.4479.0"
+        "\u6587\u4ef6\u540d": "MicrosoftEdge_X64_162.0.4480.0.exe",
+        "\u4e0b\u8f7d\u94fe\u63a5": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/f3ab3c9f-a849-4514-ade6-421cec7f56c1?P1=1798551187&P2=404&P3=2&P4=g4xLOIj83eDKRvKMTzWvEtqRbUQb0Ck2DMKs2DZddwVra824TPjw0wNHp9paqOU1B7xQNwP955gxIr4cx9EZTg%3d%3d",
+        "\u5b57\u8282\u5927\u5c0f": 292994912,
+        "Sha1": "BlVzvlVDDrx++RWF4l7wBsOSNZ4=",
+        "Sha256": "c88c5eb51366302b7af22a6e4afee2ff783ecc67d17e528e5f0b6364fbe331f8",
+        "version": "162.0.4480.0"
     },
     "msedge-canary-win-ARM64": {
-        "\u6587\u4ef6\u540d": "MicrosoftEdge_ARM64_162.0.4479.0.exe",
-        "\u4e0b\u8f7d\u94fe\u63a5": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/c2499fe9-e959-4596-9789-ebe9e9762858?P1=1798522922&P2=404&P3=2&P4=NOfKUtd1nzubqDhxDwT1WMHD3fSO9aYvwmuZBdIEkiLx4p5Sg9F9Ep%2fmD0P5vL%2bM1fMGvxcG3d8OGu1i%2bG0RqA%3d%3d",
-        "\u5b57\u8282\u5927\u5c0f": 280108896,
-        "Sha1": "WzHF5IIXx2d++RNFebI0l6/BIn4=",
-        "Sha256": "484ed9fb7de484af68cf18174fc093d5a61cbbb9af7baaca24eed5bbe2605c51",
-        "version": "162.0.4479.0"
+        "\u6587\u4ef6\u540d": "MicrosoftEdge_ARM64_162.0.4480.0.exe",
+        "\u4e0b\u8f7d\u94fe\u63a5": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/daf3be80-e645-407d-8f3b-9787e4203c6a?P1=1798551187&P2=404&P3=2&P4=MYKJYhXjDOsNHaEVT8%2bFah954a8RthGq2gmTOzog17k51hl3N9j76p9pL%2f4W4ky9Kpry5iIacvBK%2b0WwkXFnig%3d%3d",
+        "\u5b57\u8282\u5927\u5c0f": 280205152,
+        "Sha1": "wZGMqiSaE/lHmS5PUQxv3wT5ixM=",
+        "Sha256": "f811c270cff83577c04596c7c0790273ecda1e070d61bddd045ce591d7f0f9d8",
+        "version": "162.0.4480.0"
     }
 }
