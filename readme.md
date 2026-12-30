@@ -2,7 +2,7 @@
 稳定版存档：<https://github.com/babn2026/edge_installer/releases>
 
 最后检测更新时间
-2026-12-30 21:43:28 (UTC+8)
+2026-12-31 05:03:38 (UTC+8)
 
 ## 注意
 * Microsoft 直链会过期，请及时保存。
@@ -110,11 +110,11 @@
 **下载链接**：[https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/0c397f53-c59b-4d40-a2e8-d4f13fdde4c9?P1=1799100007&P2=404&P3=2&P4=lfvdq%2bg76g2bWj6%2fVHCKyb0BRT7qW7SXl3xLTYKMUTRw%2bWK8P3anI9bpnAcljZwB6NK6S%2ft8%2b0bkhqN8IQRYHA%3d%3d](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/0c397f53-c59b-4d40-a2e8-d4f13fdde4c9?P1=1799100007&P2=404&P3=2&P4=lfvdq%2bg76g2bWj6%2fVHCKyb0BRT7qW7SXl3xLTYKMUTRw%2bWK8P3anI9bpnAcljZwB6NK6S%2ft8%2b0bkhqN8IQRYHA%3d%3d)  
 
 ## canary x86
-**最新版本**：162.0.4495.0  
-**文件大小**：184.9 MB  
-**文件名**：MicrosoftEdge_X86_162.0.4495.0.exe  
-**校验值（Sha256）**：d2eb379861f4da046862c5fced70e501cd99ab39fe41a05ed4a911fd36c3d130  
-**下载链接**：[https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/cf94934d-4980-4247-8540-aca5e4ee76ca?P1=1799190523&P2=404&P3=2&P4=PkljPPMa1nypOi9Ok3VhM%2bzKyMRNZGhBFqszQM8rSEA9ZID%2fah0FyAqY0xhpd%2fw3LrI%2fP1kR9yHjdPXCodct3w%3d%3d](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/cf94934d-4980-4247-8540-aca5e4ee76ca?P1=1799190523&P2=404&P3=2&P4=PkljPPMa1nypOi9Ok3VhM%2bzKyMRNZGhBFqszQM8rSEA9ZID%2fah0FyAqY0xhpd%2fw3LrI%2fP1kR9yHjdPXCodct3w%3d%3d)  
+**最新版本**：162.0.4496.0  
+**文件大小**：184.66 MB  
+**文件名**：MicrosoftEdge_X86_162.0.4496.0.exe  
+**校验值（Sha256）**：4f950869e01f1e1188f625541a640acda5f0ce758b5e8c67688d3aee62014515  
+**下载链接**：[https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/156532d2-e7ec-49ca-a4b7-f693f53ba0db?P1=1799269419&P2=404&P3=2&P4=GWrCdI8F3b%2bvKeMGEjZ78Zh5NrXpTafCeoWel6ApmVGzOV3ynxdQpnqVwN48cSztGAq28Cq8xjZcbB617Ht0gw%3d%3d](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/156532d2-e7ec-49ca-a4b7-f693f53ba0db?P1=1799269419&P2=404&P3=2&P4=GWrCdI8F3b%2bvKeMGEjZ78Zh5NrXpTafCeoWel6ApmVGzOV3ynxdQpnqVwN48cSztGAq28Cq8xjZcbB617Ht0gw%3d%3d)  
 
 ## canary x64
 **最新版本**：162.0.4496.0  
